@@ -1,0 +1,26 @@
+[project]
+name = "baronov-ev"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "baronofff",email = "baronov.ev@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi (>=0.127.1,<0.128.0)",
+    "uvicorn (>=0.40.0,<0.41.0)",
+    "datetime (>=6.0,<7.0)"
+]
+
+[dependency-groups]
+dev = [
+    "flake8 (>=7.3.0,<8.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
